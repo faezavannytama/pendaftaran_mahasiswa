@@ -1,0 +1,47 @@
+name: pendaftaran_mahasiswa
+description: "Aplikasi Flutter untuk pendaftaran mahasiswa & verifikasi admin."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI dan ikon
+  cupertino_icons: ^1.0.8
+  lucide_icons: ^0.257.0
+
+  # State management
+  provider: ^6.1.2
+  get: ^4.6.6
+  flutter_riverpod: ^2.5.1
+
+  # Utility
+  intl: ^0.19.0
+  path: ^1.9.0
+  form_validator: ^2.1.1
+  flutter_spinkit: ^5.2.0
+
+  # HTTP & auth
+  http: ^1.2.1
+  flutter_secure_storage: ^9.0.0
+  shared_preferences: ^2.2.3
+
+  # Media (unggah foto)
+  image_picker: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
